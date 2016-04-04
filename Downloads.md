@@ -9,6 +9,9 @@ Download/Install Instructions:
 Java Install Instructions: 
 
 Download Links:
+
 <strong>Windows 7-10</strong>
+
 <em>v0.1_alpha</em>
+
 //dropbox link here
