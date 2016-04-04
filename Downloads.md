@@ -26,5 +26,3 @@ Windows 7-10:
 Mac OS:
 
 <em>v0.1_alpha</em>
-
-//dropbox link here
