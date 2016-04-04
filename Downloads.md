@@ -31,3 +31,6 @@ Are you a non-developer looking for a distribution download for Love Calculator?
 `Mac OS:`
 
 <em>v0.1_alpha</em>
+
+**Download Troubleshooting:**
+Any questions or problems with Love Calculator? Feel free to contact one of us at _niwhsa9@gmail.com_. 
