@@ -1,7 +1,9 @@
 Welcome to the Love_Calculator_rigged wiki!
 
 <h2> The Love Calculator </h2>
-This is a love calculator with a (sort-of) super secret algorithm for determining how good of a match two people are! Just enter their names into a beautiful hand written GUI and the magical python computer code will spit out the answer. 
+This is a love calculator with a (sort-of) super secret algorithm for determining how good of a match two people are! Just enter their names into a beautiful hand written GUI and the magical python computer code will spit out the answer. A great way to pass some time or laugh with friends. 
+
+Some rumors have it however that certain "pre-programmed" cases exist in the database for some truly special couples. Play around, you may just find some secrets.
 <hr>
 <h3>Credits: </h3>
 This calculator was brought to you by the following:
