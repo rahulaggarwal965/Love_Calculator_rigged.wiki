@@ -15,3 +15,6 @@ This calculator was brought to you by the following:
        <li>Wiki/Readme written by <strong>Ashwin G</strong></li>
        <li>Java/Python code integration solved by <strong>Ashwin G</strong> 
    </ul>
+
+**Contact us**
+You can contact us at niwhsa9@gmail.com
