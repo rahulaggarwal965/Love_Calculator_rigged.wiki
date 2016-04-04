@@ -16,5 +16,6 @@ This calculator was brought to you by the following:
        <li>Java/Python code integration solved by <strong>Ashwin G</strong> 
    </ul>
 
-**Contact us**
+**Contact us:**
+
 You can contact us at niwhsa9@gmail.com
