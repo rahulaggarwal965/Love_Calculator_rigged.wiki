@@ -13,7 +13,7 @@ Are you a non-developer looking for a distribution download for Love Calculator?
 
 **Download Links:**
 
-<strong>Windows 7-10</strong>
+    Windows 7-10
 
 <em>v0.1_alpha</em>
 
