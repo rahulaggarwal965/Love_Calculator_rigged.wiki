@@ -2,13 +2,12 @@ Are you a non-developer looking for a distribution download for Love Calculator?
 
 <em>Note: Love Calculator is currently still under development. There are no stable or complete builds yet to be released. ALL downloads below are currently broken. These are only here as a filler and structure.</em>
 
-Prerequisites:
+**Prerequisites:**
 
-Download/Install Instructions: 
-
-Java Install Instructions: 
-
-Download Links:
+**Download/Install Instructions: **
+`1. Find the latest stable build that is compatible with your OS
+ 2. Click on the version called release (for non-developers) which will lead you to the download.  `
+**Download Links:**
 
 <strong>Windows 7-10</strong>
 
