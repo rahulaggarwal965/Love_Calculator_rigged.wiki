@@ -5,6 +5,7 @@ Are you a non-developer looking for a distribution download for Love Calculator?
 **Prerequisites:**
 
 **Download/Install Instructions: **
+
 `1. Find the latest stable build that is compatible with your OS
  2. Click on the version called release (for non-developers) which will lead you to the download.  `
 **Download Links:**
