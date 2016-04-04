@@ -19,7 +19,11 @@ Are you a non-developer looking for a distribution download for Love Calculator?
 
 **Download Links:**
 
-Windows 7-10
+Windows 7-10:
+
+<em>v0.1_alpha</em>
+
+Mac OS:
 
 <em>v0.1_alpha</em>
 
