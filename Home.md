@@ -10,6 +10,7 @@ This calculator was brought to you by the following:
    <ul> 
        <li>Algorithm written by <strong>Rahul A</strong> in python</li>
        <li>Original idea proposed by <strong>Rahul A</strong></li>
+       <li>Database "rigged" cases proposed by <strong>Rahul A</strong></li>
        <li>Graphics/End user GUI written by <strong>Ashwin G</strong> in java</li> 
        <li>Wiki/Readme written by <strong>Ashwin G</strong></li>
        <li>Java/Python code integration solved by <strong>Ashwin G</strong> 
