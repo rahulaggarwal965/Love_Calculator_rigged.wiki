@@ -15,14 +15,19 @@ Are you a non-developer looking for a distribution download for Love Calculator?
 
     2. Click on the version called release (for non-developers) which will lead you to the download. 
 
+    3. Once downloaded, right click zip file and click "Extract All" and choose a destination you would like to 
+store the program
+
+    4. 
+
 ***
 
 **Download Links:**
 
-Windows 7-10:
+`Windows 7-10:`
 
 <em>v0.1_alpha</em>
 
-Mac OS:
+`Mac OS:`
 
 <em>v0.1_alpha</em>
