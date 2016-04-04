@@ -1,3 +1,3 @@
-## Python (Rahul):
+## Python (Rahul) - Algorithm, Rigged Cases: 
 
-## Java (Ashwin): 
+## Java (Ashwin) - Graphics, Integration: 
