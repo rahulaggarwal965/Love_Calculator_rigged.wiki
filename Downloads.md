@@ -5,6 +5,7 @@ Are you a non-developer looking for a distribution download for Love Calculator?
 ***
 
 **Prerequisites:**
+* Java 1.8_65 or higher (download <a href = "https://java.com/en/download/">here<a>)
 
 ***
 
