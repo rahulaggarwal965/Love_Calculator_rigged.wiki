@@ -38,4 +38,4 @@ Are you a non-developer looking for a distribution download for Love Calculator?
 
 **Download Troubleshooting:**
 
-Any questions or problems with Love Calculator? Feel free to contact one of us at _niwhsa9@gmail.com_. 
+Any questions or problems with Love Calculator? Feel free to contact one of us at _niwhsa9@gmail.com_ or at _rahulaggarwal965@gmail.com_. 
