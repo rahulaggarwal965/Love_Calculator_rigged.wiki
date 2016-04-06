@@ -10,7 +10,7 @@ Are you a non-developer looking for a distribution download for Love Calculator?
 ***
 
 **Download/Install Instructions:**
-
+**Video Tutorial:** https://youtu.be/_LhEGkOxm8c
 
     1. Find the latest stable build that is compatible with your OS.
 
