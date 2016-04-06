@@ -26,7 +26,7 @@ Are you a non-developer looking for a distribution download for Love Calculator?
 
 `Windows 7-10:`
 
-<a href = "https://github.com/rahulaggarwal965/Love_Calculator_rigged/blob/master/Release%20Builds/Distribution%20Builds/Love_Calculator_v0.1_alpha.jar?raw=true"> <em>v0.1_alpha</em> </a>
+<a href = <em>"https://github.com/rahulaggarwal965/Love_Calculator_rigged/blob/master/Release%20Builds/Windows/Distribution%20Builds/release1.0_alpha.zip" </em></a>
 
 `Mac OS:`
 
