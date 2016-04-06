@@ -18,7 +18,10 @@ Are you a non-developer looking for a distribution download for Love Calculator?
 
     3. Once downloaded, right click zip file and click "Extract All" and choose a destination you would like to store the program
 
-    4. In the extracted file, double click on the "Calculate.jar" file, this will run the program
+    4. In the extracted file, double click on the "Love_Calculator.jar" file, this will run the program
+
+    5. If on windows, you can double click run.bat 
+
 
 ***
 
