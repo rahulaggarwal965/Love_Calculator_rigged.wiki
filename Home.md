@@ -18,4 +18,4 @@ This calculator was brought to you by the following:
 
 **Contact us:**
 
-You can contact us at niwhsa9@gmail.com
+You can contact us at niwhsa9@gmail.com or at rahulaggarwal965@gmail.com
