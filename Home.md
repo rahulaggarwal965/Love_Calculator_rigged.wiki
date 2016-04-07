@@ -22,6 +22,7 @@ This calculator was brought to you by the following:
 
 **Download:**
 Get a release build <a href="https://github.com/rahulaggarwal965/Love_Calculator_rigged/wiki/Downloads">here</a>
+
 **Contact us:**
 
 You can contact us at niwhsa9@gmail.com or at rahulaggarwal965@gmail.com
